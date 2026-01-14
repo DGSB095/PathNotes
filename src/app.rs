@@ -16,7 +16,7 @@ pub async fn run()
 }
 
 async fn hello() -> &'static str {
-    "Hello, world!"
+    "Hello, world! I'm testing git."
 }
 
 async fn root() -> &'static str {
